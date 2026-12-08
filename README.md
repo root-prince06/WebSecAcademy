@@ -1,50 +1,42 @@
 # WebSec Academy
 
-A free-resource, self-paced, video-first web application security learning website, styled after the existing Bug Bounty Academy. No timers, deadlines, registration requirements for the website, or locked lessons.
+Free, responsive, practical web application security and bug bounty learning roadmap. Self-paced, with no deadlines or account required to use the website.
 
 ## Curriculum
 
-37 modules across six independent phases:
+The original 37 lessons and six tracks remain at their original IDs for progress continuity. This upgrade adds 42 new topic-specific lessons, bringing the total to **79 lessons across seven tracks**:
 
-1. Fundamentals (networking, Linux, HTTP, JavaScript, SQL, Python and Git)
-2. CWES-aligned web exploitation and vulnerability assessment
-3. BSCP-aligned Burp Suite and practical web security
-4. API Security (REST, GraphQL, OAuth, JWT, authorization)
-5. CWEE-aligned advanced exploitation
-6. OSWE-aligned optional source code auditing
+1. Fundamentals: DNS, web architecture, browser security, storage and backend boundaries.
+2. CWES-aligned: CSRF, command injection, redirects, information disclosure, subdomain takeover indicators, parameter pollution and JavaScript analysis.
+3. BSCP-aligned: CORS, clickjacking, DOM, WebSockets, web cache deception, Burp Community/Pro differences and unseen lab practice.
+4. API Security: inventory/versioning and unsafe consumption of third-party APIs.
+5. CWEE-aligned: advanced XSS, second-order injection, server-side prototype pollution and request parsing.
+6. OSWE-aligned (optional): dedicated PHP, Python, Java, Node.js and ASP.NET code audit studies plus patch analysis.
+7. Bug Bounty Operations (parallel from the CWES phase): 12 practical lessons in policy, recon, mapping, hunting, severity, reporting, triage and disclosure.
 
 ## Features
 
-- Responsive security dashboard with dark and light themes
-- Searchable pathway and individual lessons
-- Links to video discovery, primary documentation and authorized labs
-- Practice checkpoints and manually marked lesson completion
-- Local browser-based progress and private notes
-- JSON progress export and import
-- Markdown vulnerability report builder
-- GitHub Pages-compatible static site; no backend or paid dependencies
+- Original progress key `websec-academy-v1` and original 37 lesson IDs maintained.
+- Seven searchable tracks, responsive dark/light UI, bookmarks through browser notes and JSON progress export/import.
+- Original direct embedded videos retained; new topics default to official documentation and authorized labs rather than unverified YouTube IDs.
+- Topic-specific practical exercises with evidence deliverables for all added lessons.
+- Dedicated tool library with 15 official setup/documentation links and controlled hands-on tasks.
+- 12-question scenario assessment with instant scored feedback and explanations, resettable and without a timer.
+- Vulnerability report builder (Markdown) and local notes.
+- All resources are free to access for learning, although certain third-party accounts, paid software tiers, or official certification exams may cost money.
 
-## Resource transparency
+## Learning approach
 
-The long-term curricular design target is 60–70% video-based instruction (nominally 65%). **This first version supplies specific-topic video-search links rather than independently reviewed and rated individual watch URLs.** Accordingly it does not claim that every video has been selected by view count, ratings, freshness, or verified feedback. The main practical resources are PortSwigger Web Security Academy, OWASP crAPI/Juice Shop/WebGoat, OverTheWire and other free training materials. Some third-party providers require a free account, and some advanced features/labs may be paid; the academy itself does not require purchases.
+Suggested activity allocation: **25% videos/theory, 50% labs, 15% authorized hunting, 10% reporting and review**. This is guidance, not a forced schedule. Burp Suite Professional is **not** free and is not required for the website's labs; its differences are explained in the curriculum.
 
-Skill alignments are independent preparation, not official certification courses. Official certification exams are generally paid.
+## Content transparency and limitations
 
-## Publishing on GitHub Pages
+This expansion improves breadth and practical tasks; it does not guarantee certification exam readiness. Some existing videos are reused or supplementary. Added topic-specific videos and advanced mock lab infrastructure are future curation needs. Written exercises require honest self-attestation, while the assessment grades selected-response understanding only. It does not validate a submitted exploit, code patch or report automatically. All tests must stay within written authorization; keep low request rates and never store secrets in local notes.
 
-In repository **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/(root)**, and save. After GitHub completes the deployment, the expected public address is:
+## GitHub Pages
+
+Deploy branch **main**, directory **/(root)** under Settings → Pages. The single-file `index.html` bundles current script contents to prevent stale JS cache mismatch; `curriculum.js` and `app.js` remain readable source mirrors.
 
 https://root-prince06.github.io/WebSecAcademy/
 
-## Privacy and ethical use
-
-All progress is stored in this browser's localStorage and can be lost when storage is cleared. Export JSON backups regularly. Do not enter passwords or sensitive third-party data in notes or reports. Test only targets you own or have explicit authorization to assess.
-
-## Source
-
-- index.html — static page shell
-- styles.css — responsive dark/light layout
-- curriculum.js — learning phases and curated resources
-- app.js — lessons, state, tracking and export/import
-
-The reference project https://github.com/root-prince06/BugBountyAcademy was not modified.
+The original BugBountyAcademy repository remains untouched.
