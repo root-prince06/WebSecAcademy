@@ -8,7 +8,7 @@ const link=(url,label,cls='btn')=>'<a class="'+cls+'" href="'+e(url)+'" target="
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{alert('Browser storage unavailable; export your progress.')}};
 const get=m=>A.find(x=>x.id===m),phase=p=>P.find(x=>x.id===p);
 const progress=arr=>({done:arr.filter(m=>s.done[m.id]).length,total:arr.length});
-const bar=arr=>{const x=progress(arr);return '<div class="bar" role="progressbar" aria-label="Progress" aria-valuenow="'+x.done+'" aria-valuemin="0" aria-valuemax="'+x.total+'"><div style="width:"+(x.total?100*x.done/x.total:0)+'%"></div></div>'};
+const bar=arr=>{const x=progress(arr);return '<div class="bar" role="progressbar" aria-label="Progress" aria-valuenow="'+x.done+'" aria-valuemin="0" aria-valuemax="'+x.total+'"><div style="width:'+(x.total?100*x.done/x.total:0)+'%"></div></div>'};
 function go(v,arg=''){view=v;id=arg;render();side.classList.remove('open');window.scrollTo(0,0)}
 function navRender(){let f=filter.toLowerCase();nav.innerHTML=P.map(p=>{let matches=p.modules.filter(m=>(p.name+' '+m.title).toLowerCase().includes(f));if(!matches.length)return '';let count=progress(p.modules);return '<button class="phase-nav '+(id===p.id?'active':'')+'" data-phase="'+p.id+'">'+e(p.name)+(p.optional?' ★':'')+' · '+count.done+'/'+count.total+'</button>'+((id===p.id||f)?matches.map(m=>'<button class="lesson-nav '+(s.done[m.id]?'done':'')+'" data-lesson="'+m.id+'">'+(s.done[m.id]?'✓ ':'› ')+e(m.title)+'</button>').join(''):'')}).join('')||'<p class="muted">No results.</p>'}
 const hero=(k,h,sub)=>'<div class="hero"><div class="eyebrow">'+e(k)+'</div><h1>'+e(h)+'</h1><p class="muted">'+e(sub)+'</p></div>';
