@@ -5,3 +5,5 @@ window.VIDEOS={"p1m3":["https://www.youtube.com/watch?v=fMPvCyD2v4w","Rana Khali
 window.VIDEOS["p1m7"]=["https://www.youtube.com/watch?v=oBtJ7bryKII","NahamSec — How To Write A Pentest Report That Gets Your Findings Fixed"];
 
 window.VIDEOS["p1m0"]=["https://www.youtube.com/watch?v=p4JgIu1mceI","Jason Haddix — The Bug Hunter’s Methodology v4.0: Recon Edition (NahamCon 2020)"];
+
+window.VIDEOS["p1m4"]=["https://www.youtube.com/watch?v=XdlCWekzMq4","hexdump — Cross Site Scripting (Stored, Reflected and DOM)"];
