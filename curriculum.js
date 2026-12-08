@@ -7,3 +7,5 @@ window.VIDEOS["p1m7"]=["https://www.youtube.com/watch?v=oBtJ7bryKII","NahamSec �
 window.VIDEOS["p1m0"]=["https://www.youtube.com/watch?v=p4JgIu1mceI","Jason Haddix — The Bug Hunter’s Methodology v4.0: Recon Edition (NahamCon 2020)"];
 
 window.VIDEOS["p1m4"]=["https://www.youtube.com/watch?v=XdlCWekzMq4","hexdump — Cross Site Scripting (Stored, Reflected and DOM)"];
+
+window.VIDEOS["p1m5"]=["https://www.youtube.com/watch?v=B4v2hDyNxsw","Cyb3rak — File Upload Vulnerabilities Explained | PortSwigger"];
