@@ -9,3 +9,5 @@ window.VIDEOS["p1m0"]=["https://www.youtube.com/watch?v=p4JgIu1mceI","Jason Hadd
 window.VIDEOS["p1m4"]=["https://www.youtube.com/watch?v=XdlCWekzMq4","hexdump — Cross Site Scripting (Stored, Reflected and DOM)"];
 
 window.VIDEOS["p1m5"]=["https://www.youtube.com/watch?v=B4v2hDyNxsw","Cyb3rak — File Upload Vulnerabilities Explained | PortSwigger"];
+
+Object.assign(window.VIDEOS,{"p4m4":["https://www.youtube.com/watch?v=ZaOtY4i5w_U","LiveOverflow — Sources and Sinks: Code Review Basics"],"p5m0":["https://www.youtube.com/watch?v=ZaOtY4i5w_U","LiveOverflow — Sources and Sinks: Code Review Basics"],"p5m3":["https://www.youtube.com/watch?v=ZaOtY4i5w_U","LiveOverflow — Manual Taint Analysis"],"p5m1":["https://www.youtube.com/watch?v=ZaOtY4i5w_U","LiveOverflow — PHP source and sink review"]});
