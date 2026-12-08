@@ -7,3 +7,5 @@
 
 /* Match Dashboard navigation typography and spacing, with bold module labels. */
 #nav .phase-nav{display:block;width:100%;text-align:left!important;font-size:inherit!important;line-height:inherit!important;font-weight:700;padding:9px 10px!important;border-radius:5px;border-left:0!important}#nav .phase-nav strong{font-size:inherit;font-weight:700}#nav .phase-nav small{font-size:11px!important;font-weight:400}#nav .phase-nav.active{border-left:0!important}
+
+#nav .lesson-nav{font-weight:700!important}
